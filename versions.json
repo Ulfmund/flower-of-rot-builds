@@ -2,6 +2,15 @@
   "format": 1,
   "game": [
     {
+      "version": "0.1.1",
+      "date": "2026-12-24",
+      "channel": "stable",
+      "notes": "## A new way down every time\n- The house and the cellar stay the same. Below them, the world is dug anew for every trip.\n- The Cutover is longer, foggier, and has far more living in it. Three small creatures have joined the seven big ones.\n- Two side levels open off the first hollow. Both are more dangerous than the main way, and both hold better finds.\n- Things to learn to keep away from, or to use on others: rusty traps, wasps' nests, puffballs, pitch, gas, and limbs that creak before they fall.\n- Whatever you find lying down there also mends one petal.\n- A trip saved in 0.1.0 can't be continued. What lifts you, and the .38, are still yours.\n\n## Kasey\n- F kicks. Kick small creatures, stones, fallen limbs, and whatever looks rotten.\n- Petals go into her hoodie pocket (12 places). Press Tab to put them on a flower whenever nothing is after you.\n- E takes what lies there. 4 draws the .38, and the left mouse button fires it.\n- No dash to begin with. You can earn one.\n- The keys are on a paper pinned up in the cellar. Look at it with E.\n\n## Easier to read\n- Ledges have a light upper edge. Jump up through them, and hold S to drop. Trees, stumps and props stand behind you, so you can walk past them.\n- What dies below leaves crystals of faerie blood, which come to you when you are near. That is the money.\n- At the salt you can spend crystals on another look at what is offered.\n- The card at the end of a trip is pictures and numbers, with a line about whatever got you.\n\n## Fixed\n- Dashing into a wall no longer digs through dirt or slows the game down.\n- The night beside the house no longer ends in a straight edge.\n- Kasey can no longer get stuck for good with her head in a dent of the roof.\n\n## Good to know\n- The world and its creatures are new and still being balanced. Tell us where it was unfair.",
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.1.1/flower-of-rot-0.1.1-win64.zip",
+      "sha256": "27af1af95a78ed5f86038e519f71ecf53ffa4efaed6e3cff7e07d9b9223a0129",
+      "size": 61230079
+    },
+    {
       "version": "0.1.0",
       "date": "2026-12-24",
       "channel": "stable",
