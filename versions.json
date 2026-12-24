@@ -1,5 +1,25 @@
 {
   "format": 1,
-  "game": [],
-  "launcher": []
+  "game": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-24",
+      "channel": "stable",
+      "notes": "## The descent\n- Go down from the cellar into a spirit world under Michigan: the Cutover, a dead pine forest, and the Old Workings, a copper mine.\n- Kasey starts on foot, with one slow flower and no shield. She gets stronger as she goes, and loses her flowers when she dies.\n- Seven creatures live down there. Each one warns you before it strikes, in its own way.\n- Her father's revolver lies in the cellar. Six rounds, and very few to spare.\n- Rest at the salt lines. That's where your trip is saved.\n\n## Everything reacts\n- Wood burns, trees fall, props give way, water floods, gas explodes, and lightning runs along copper.\n- Press Tab to rearrange your flower's petals. Strange orders are worth trying.\n\n## Also here\n- The run: one fight after another, and a choice of three rewards.\n- Free play, with every flower and a sandbox (F2).\n\n## Good to know\n- This is an early build. It has been tested mostly by bots, and some of the text is a stand-in.\n- It is bloody. Flashes and screen shake can be turned down under Settings.\n- If it runs slowly, try Low under Graphics.\n- If it crashes, use Copy crash report under Settings and send it on.",
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.1.0/flower-of-rot-0.1.0-win64.zip",
+      "sha256": "2e3e6464c709e6b784f38c9cf1fd414af66cf8ef47e52667f1c3dbbabe93fdb6",
+      "size": 60133359
+    }
+  ],
+  "launcher": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-24",
+      "channel": "stable",
+      "notes": "## The first launcher\n- Installs the game, keeps several versions side by side, and updates them when you say so.\n- Goes on with your last trip in one click.\n- Graphics, sound and the benchmark in one place.\n- Updates itself.",
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/launcher-v0.1.0/flower-of-rot-launcher.exe",
+      "sha256": "599cff680611d07425c05e4025605a29bb544996555a0dea8da9245f93beb373",
+      "size": 8330240
+    }
+  ]
 }
