@@ -2,6 +2,181 @@
   "format": 1,
   "game": [
     {
+      "version": "0.3.2",
+      "date": "2026-12-25",
+      "channel": "stable",
+      "notes": "**A trip saved in an earlier version ends with this one**, because the spirit world is built a little differently now. What you had for good stays yours.\n\n## New\n- **Flying.** Hold Space in the air to float, and steer with W, A, S and D. Kasey gathers speed and drifts, so turns become curves. Floating costs little, flying a lot, and the ground gives it back.\n- **Her first flower is a Water Bolt.** Water puts out fires, cools hot ground, and puts her out if she casts it at her feet.\n- **Cards and garden at a glance.** Icons and numbers instead of sentences. A green arrow is better than what she wears, a red one worse, a yellow dash the same.\n- **S on the ground** makes her crouch and crawl. On a slope, S and the way down make her slide, and she keeps the speed.\n- **Combined petals.** An element and a form can share one petal. \"Water Bolt\" does what \"Water\" and \"Bolt\" do side by side, in one slot.\n- **Enchantments** of a flower have a name and an icon, and a tooltip in the garden.\n- **The garden works on a gamepad.**\n\n## Changed\n- Flowers can be changed at salt lines only. An icon at the top left shows when.\n- A bear trap holds her until she has worked it open (A and D), and then she limps for a while.\n- A stolen petal can be seen: it flies to the thief, hovers over its head, and comes back when she wins it back.\n- Crystals stay where they fall until she comes near.\n- Standing dead wood and the brambles of the rot belong to the background now. Shots fly past them.\n- Clips are under 10 MB, small enough for Discord. \"Clips in full quality\" in the settings brings the large ones back.\n- The Dogman and others with a health bar no longer flash white. The spot that was struck glows for a moment.\n- Things to pick up glint; they no longer have names floating over them.\n- Picking up crystals sounds softer.\n\n## Fixed\n- Whoever grabs her in the air falls with her, and she can always fight her way out.\n- Falling wood no longer buries itself in her. It hits, and glances off.\n- Splinters and wood chips no longer carry her on water or block her way.",
+      "lead": "**A trip saved in an earlier version ends with this one**, because the spirit world is built a little differently now. What you had for good stays yours.",
+      "lines": [
+        {
+          "text": "**Flying.** Hold Space in the air to float, and steer with W, A, S and D. Kasey gathers speed and drifts, so turns become curves. Floating costs little, flying a lot, and the ground gives it back.",
+          "weight": "big",
+          "kind": "new",
+          "media": "fly"
+        },
+        {
+          "text": "**Her first flower is a Water Bolt.** Water puts out fires, cools hot ground, and puts her out if she casts it at her feet.",
+          "weight": "big",
+          "kind": "new",
+          "media": "water"
+        },
+        {
+          "text": "**Cards and garden at a glance.** Icons and numbers instead of sentences. A green arrow is better than what she wears, a red one worse, a yellow dash the same.",
+          "weight": "big",
+          "kind": "new",
+          "media": "cards"
+        },
+        {
+          "text": "**S on the ground** makes her crouch and crawl. On a slope, S and the way down make her slide, and she keeps the speed.",
+          "weight": "medium",
+          "kind": "new",
+          "media": "slide"
+        },
+        {
+          "text": "**Combined petals.** An element and a form can share one petal. \"Water Bolt\" does what \"Water\" and \"Bolt\" do side by side, in one slot.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**Enchantments** of a flower have a name and an icon, and a tooltip in the garden.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**The garden works on a gamepad.**",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "Flowers can be changed at salt lines only. An icon at the top left shows when.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "A bear trap holds her until she has worked it open (A and D), and then she limps for a while.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "A stolen petal can be seen: it flies to the thief, hovers over its head, and comes back when she wins it back.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Crystals stay where they fall until she comes near.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Standing dead wood and the brambles of the rot belong to the background now. Shots fly past them.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Clips are under 10 MB, small enough for Discord. \"Clips in full quality\" in the settings brings the large ones back.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "The Dogman and others with a health bar no longer flash white. The spot that was struck glows for a moment.",
+          "weight": "small",
+          "kind": "changed"
+        },
+        {
+          "text": "Things to pick up glint; they no longer have names floating over them.",
+          "weight": "small",
+          "kind": "changed"
+        },
+        {
+          "text": "Picking up crystals sounds softer.",
+          "weight": "small",
+          "kind": "changed"
+        },
+        {
+          "text": "Whoever grabs her in the air falls with her, and she can always fight her way out.",
+          "weight": "small",
+          "kind": "fixed"
+        },
+        {
+          "text": "Falling wood no longer buries itself in her. It hits, and glances off.",
+          "weight": "small",
+          "kind": "fixed"
+        },
+        {
+          "text": "Splinters and wood chips no longer carry her on water or block her way.",
+          "weight": "small",
+          "kind": "fixed"
+        }
+      ],
+      "media": [
+        {
+          "name": "fly",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.2/fly.mp4",
+          "sha256": "6ab74e3238eb0e1c74f5812f2a9063222783f4ec4e386cfb7e424b6cc55f0b21",
+          "size": 2133292,
+          "width": 1280,
+          "height": 720,
+          "seconds": 6.83,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.2/fly.webp",
+            "sha256": "5471d09b23463d8ab5840996b2997303a9abe2e6759c74e9cd058a491d9d4b37",
+            "size": 32232
+          }
+        },
+        {
+          "name": "water",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.2/water.mp4",
+          "sha256": "ffe6468e6cb07db2deb2a37a1f3f0c31db9e3df579d8bc6a73a545df45da1b2d",
+          "size": 2068607,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.87,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.2/water.webp",
+            "sha256": "17b9d14df6e61656b5e328367cb889473198c4f912609fe185ae895dddd78d76",
+            "size": 26114
+          }
+        },
+        {
+          "name": "cards",
+          "kind": "pair",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.2/cards.after.webp",
+          "sha256": "5f0d77eb4be207e3bcf5a8499db4bffbde0bc379589ee3555b0f331dbc0cafb8",
+          "size": 42132,
+          "width": 1280,
+          "height": 720,
+          "before": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.2/cards.before.webp",
+            "sha256": "3c2f7f3382f209dc82d284368db4eae15aa37851be40dec168d391374ae914ab",
+            "size": 46390
+          }
+        },
+        {
+          "name": "slide",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.2/slide.mp4",
+          "sha256": "984ca11ff2c3df00bed7a799d29e1bdd3494e3d2827f0294f86ec768688e7b34",
+          "size": 1690346,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.67,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.2/slide.webp",
+            "sha256": "a01ecea18c551ac700ad70c82c44ddbbeb6f61cd0f69754664c19cd1800335d8",
+            "size": 31702
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.2/flower-of-rot-0.3.2-win64.zip",
+      "sha256": "0bd9d8dacd792ec2d862c3bab788cb3e9140c17b1926955ac4e5ab664a04e930",
+      "size": 62881119
+    },
+    {
       "version": "0.3.1",
       "date": "2026-12-25",
       "channel": "stable",
