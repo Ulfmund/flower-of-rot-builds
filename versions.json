@@ -224,6 +224,42 @@
   ],
   "launcher": [
     {
+      "version": "0.2.0",
+      "date": "2026-12-25",
+      "channel": "stable",
+      "notes": "## New\n- **See what's new** as short clips and pictures, right on the first page. Click one to open it large.\n- **Changes by weight.** The big ones come first, in gold.\n- Lines with a play or picture sign can be clicked.\n- Clips are silent until you click the speaker.\n\n## Changed\n- Fewer words, more icons, on every page.",
+      "lines": [
+        {
+          "text": "**See what's new** as short clips and pictures, right on the first page. Click one to open it large.",
+          "weight": "big",
+          "kind": "new"
+        },
+        {
+          "text": "**Changes by weight.** The big ones come first, in gold.",
+          "weight": "big",
+          "kind": "new"
+        },
+        {
+          "text": "Lines with a play or picture sign can be clicked.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "Clips are silent until you click the speaker.",
+          "weight": "small",
+          "kind": "new"
+        },
+        {
+          "text": "Fewer words, more icons, on every page.",
+          "weight": "medium",
+          "kind": "changed"
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/launcher-v0.2.0/flower-of-rot-launcher.exe",
+      "sha256": "47958d853f448272edb31a058c42273dff4068fda10b4b6f22b2d779c2db6bf4",
+      "size": 8445440
+    },
+    {
       "version": "0.1.0",
       "date": "2026-12-24",
       "channel": "stable",

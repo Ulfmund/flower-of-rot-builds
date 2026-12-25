@@ -6,7 +6,7 @@ Magical girls, a hostile spirit world under Michigan, and a simulation where eve
 
 ## Play it
 
-**[Download the launcher](https://github.com/Ulfmund/flower-of-rot-builds/releases/download/launcher-v0.1.0/flower-of-rot-launcher.exe)**, start it, and press **Install and play**. It keeps the game up to date, and nothing else needs installing.
+**[Download the launcher](https://github.com/Ulfmund/flower-of-rot-builds/releases/download/launcher-v0.2.0/flower-of-rot-launcher.exe)**, start it, and press **Install and play**. It keeps the game up to date, and nothing else needs installing.
 
 The launcher isn't signed, because a signing certificate costs money every year, so Windows may say "Windows protected your PC". "More info", then "Run anyway" starts it. The warning means that Windows doesn't know who made the file, so only do that with one you got from this page.
 
