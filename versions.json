@@ -2,6 +2,15 @@
   "format": 1,
   "game": [
     {
+      "version": "0.3.1",
+      "date": "2026-12-25",
+      "channel": "stable",
+      "notes": "## New\n- **Clips.** Press **B** and the last 30 seconds are saved as a video with sound, in the `clips` folder next to your screenshots. The clip stays on your PC; the game sends it nowhere.\n- **Death replays.** When a trip or a run ends, the last few seconds play in the corner of the screen. **B** there saves how you fell. You can start again right away, as before.\n- Both are on by themselves if your graphics card can record video on its own. You can switch them on or off under Settings, Screen and quality.\n\n## Fixed\n- The flash slider now also dims the white blink of a creature that is hit.",
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.1/flower-of-rot-0.3.1-win64.zip",
+      "sha256": "1a404592993f7776dc5b5fc3f36925efb70c0af8a0b90a61f578da036c71a645",
+      "size": 62575953
+    },
+    {
       "version": "0.3.0",
       "date": "2026-12-25",
       "channel": "stable",
