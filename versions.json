@@ -2,6 +2,15 @@
   "format": 1,
   "game": [
     {
+      "version": "0.3.0",
+      "date": "2026-12-25",
+      "channel": "stable",
+      "notes": "**A trip saved in an earlier version ends with this one**, because the spirit world is built differently now. What you had for good stays yours.\n\n## New\n- The first boss on the surface. Cross the first salt line, rest, and you wake up in front of her. Losing costs your trip nothing. Beating her leaves you something you will need: there is bad air on the way through the Old Workings now, and nobody gets through it without help.\n- Press **V** to see what is under your cursor: creature, material, whether it blocks you, and where you are. **C** copies it, for feedback.\n- Dying shows what killed you, and how, in one line.\n\n## The caves\n- The Cutover is chambers joined by low passages instead of long halls. There are far fewer places to pick everyone off from safety.\n- Walls that block you look different from the background, in the dark and in firelight too.\n- The foggy side has four connected levels. The other side is a climb through traps, a long stone bridge and five waterfalls.\n\n## The creatures\n- The Dogman is a real fight: he throws his pole and calls it back, leaps, hurls stones and shrugs off most of what is shot at him from afar.\n- La Borda gets to you wherever you stand, and her cord reaches as far as it looks.\n- Blows land where they are drawn, on slopes and ledges as well. Creatures climb, jump gaps, go around, and avoid fire and traps they can see. They can still be tricked.\n- They no longer lose track of her behind a ledge and stand about. One that is stuck jumps, takes a run-up or digs its way out.\n- In the Cutover they hit harder and strike again sooner.\n\n## Kasey\n- Flowers from the first zone are weaker and no longer dig, except for a rare lucky find. Every petal you add to one is an improvement.\n- Petals are rarer and lie one at a time.\n- Hovering starts without a jolt, goes at about walking speed and lasts longer. Swimming is slower.\n- Crystallized blood has to be walked over. There is a magnet to be found further down.\n- Her own spells can hurt her. You can turn that off in the menu, under Tuning.\n- A falling bough takes nine petals. A shield stops it, and breaks.\n\n## Fixed\n- The dark, L-shaped shadow beside hollow stumps. The notes for 0.2.0 blamed burned buildings, and that was wrong.\n- On a busy PC, going down could take minutes.",
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.0/flower-of-rot-0.3.0-win64.zip",
+      "sha256": "7c706fd57113db6a3fdc47fcebba5a4be293d84dbf8b99a8fb51753fe0a9542d",
+      "size": 62447161
+    },
+    {
       "version": "0.2.0",
       "date": "2026-12-24",
       "channel": "stable",
