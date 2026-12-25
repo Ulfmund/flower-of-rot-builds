@@ -2,6 +2,15 @@
   "format": 1,
   "game": [
     {
+      "version": "0.2.0",
+      "date": "2026-12-24",
+      "channel": "stable",
+      "notes": "## Seeing more\n- The camera follows your crosshair much further, most of all downwards. Kasey always stays on screen.\n- Flowers are real plants now, with stems and leaves in the colour of their petals, and can be seen from across the screen. What a flower is made of still shows only up close.\n- Loose petals, blessings and cartridges have small pictures of their own.\n- Ground that is hot enough to hurt glows like embers, several pixels deep and through the ash on top.\n\n## Fixed\n- Pixels left hanging in the air crumble and fall. Most of them were lying on things Kasey walks through.\n- A rot garden with a little blood left over withers as it should.\n\n## Good to know\n- The far wall of a building that burned down can still leave a dark edge behind. That comes next.",
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.2.0/flower-of-rot-0.2.0-win64.zip",
+      "sha256": "4cd6d5ebcc86b516bd43abd1af84b62526be29b53cc222b82048d993a09e6e7d",
+      "size": 61243157
+    },
+    {
       "version": "0.1.1",
       "date": "2026-12-24",
       "channel": "stable",
