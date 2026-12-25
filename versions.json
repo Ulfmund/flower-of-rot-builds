@@ -2,6 +2,138 @@
   "format": 1,
   "game": [
     {
+      "version": "0.3.3",
+      "date": "2026-12-25",
+      "channel": "stable",
+      "notes": "## New\n- **Controls.** A drawn keyboard and mouse shows what every key does. Drag a label to another key to change it. F1 opens it in the game, and the pause menu and settings have it too.\n- **Dying.** She lies where she fell until you say \"Again\". Then she turns to faerie dust and drifts towards where she wakes. \"Instant Respawn\" in the settings skips the dust.\n- **The death card** has the replay in the middle, a word for how she died, icons and a small map.\n- **Play has two ways down, and each keeps its own trip.** Story (WIP) is the one you know: a trip from 0.3.2 goes on there.\n- **Descent** goes straight down, with no surface. At the first salt line she can fly already, and the tamer's canary waits beside it.\n- **Shake the mouse** and the crosshair grows until you've found it.\n- The Controls page can show a gamepad's buttons too, and \"Restore Defaults\" puts everything back.\n\n## Changed\n- E no longer blinks, it only interacts. Blink is on the middle mouse button.\n- Mouse4 no longer kicks. F does.\n- Every hint in the game names the key you chose.\n- Free play is called Sandbox.\n- The run is no longer in the menu.\n- All menus have shorter words.\n\n## Fixed\n- She always gets out from under a fallen roof.\n- A roof that hits the corner of her head hurts now.",
+      "lines": [
+        {
+          "text": "**Controls.** A drawn keyboard and mouse shows what every key does. Drag a label to another key to change it. F1 opens it in the game, and the pause menu and settings have it too.",
+          "weight": "big",
+          "kind": "new",
+          "media": "controls"
+        },
+        {
+          "text": "**Dying.** She lies where she fell until you say \"Again\". Then she turns to faerie dust and drifts towards where she wakes. \"Instant Respawn\" in the settings skips the dust.",
+          "weight": "big",
+          "kind": "new",
+          "media": "dust"
+        },
+        {
+          "text": "**The death card** has the replay in the middle, a word for how she died, icons and a small map.",
+          "weight": "big",
+          "kind": "new",
+          "media": "death"
+        },
+        {
+          "text": "**Play has two ways down, and each keeps its own trip.** Story (WIP) is the one you know: a trip from 0.3.2 goes on there.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**Descent** goes straight down, with no surface. At the first salt line she can fly already, and the tamer's canary waits beside it.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**Shake the mouse** and the crosshair grows until you've found it.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "The Controls page can show a gamepad's buttons too, and \"Restore Defaults\" puts everything back.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "E no longer blinks, it only interacts. Blink is on the middle mouse button.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Mouse4 no longer kicks. F does.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Every hint in the game names the key you chose.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Free play is called Sandbox.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "The run is no longer in the menu.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "All menus have shorter words.",
+          "weight": "small",
+          "kind": "changed"
+        },
+        {
+          "text": "She always gets out from under a fallen roof.",
+          "weight": "small",
+          "kind": "fixed"
+        },
+        {
+          "text": "A roof that hits the corner of her head hurts now.",
+          "weight": "small",
+          "kind": "fixed"
+        }
+      ],
+      "media": [
+        {
+          "name": "controls",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.3/controls.mp4",
+          "sha256": "7be8fab6400f792e9277fc035052fb86da68758979092ff1966b0d068cda26cb",
+          "size": 290496,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.75,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.3/controls.webp",
+            "sha256": "81649eb75abe940e5a2b7a1d46b938c56ff4f260859381a5f0b1813f4f701ac7",
+            "size": 31418
+          }
+        },
+        {
+          "name": "dust",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.3/dust.mp4",
+          "sha256": "38441e9196a9adab47fdad57dedf184c23b8b1399f244b1bd21ac2d472e0343b",
+          "size": 1617243,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.47,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.3/dust.webp",
+            "sha256": "5e6defca4713d8e3af39651bebcbfdb44d6221a4e2d31db2f545a57395ade947",
+            "size": 30656
+          }
+        },
+        {
+          "name": "death",
+          "kind": "still",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.3/death.webp",
+          "sha256": "5129aeb34e2a5d3a3af8d49834ca320f3fdd06eb6d7f05d84cd03b85b4c48f05",
+          "size": 32064,
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.3/flower-of-rot-0.3.3-win64.zip",
+      "sha256": "7a8729787d91986cbf4656765fbbcb91b8fde2536f917dcca406d8c685cfc766",
+      "size": 62926915
+    },
+    {
       "version": "0.3.2",
       "date": "2026-12-25",
       "channel": "stable",
