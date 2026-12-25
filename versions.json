@@ -2,6 +2,46 @@
   "format": 1,
   "game": [
     {
+      "version": "0.3.4",
+      "date": "2026-12-25",
+      "channel": "stable",
+      "notes": "## Fixed\n- **Sliding** looks like sliding now: sat down on the slope, one hand trailing.\n- Crouching and crawling have pictures of their own too.",
+      "lines": [
+        {
+          "text": "**Sliding** looks like sliding now: sat down on the slope, one hand trailing.",
+          "weight": "big",
+          "kind": "fixed",
+          "media": "slide"
+        },
+        {
+          "text": "Crouching and crawling have pictures of their own too.",
+          "weight": "medium",
+          "kind": "fixed"
+        }
+      ],
+      "media": [
+        {
+          "name": "slide",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.4/slide.mp4",
+          "sha256": "4e9029b61c475c58e27371000b4866fc4f3312ac70fcc653ee9d9f30a9eb1336",
+          "size": 1962041,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.83,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.4/slide.webp",
+            "sha256": "ab05d9608f0db80d6014e315af3327a5da0ae25577ad98e28bf4f456524683f2",
+            "size": 35958
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.4/flower-of-rot-0.3.4-win64.zip",
+      "sha256": "4a05e82257b558074b534bfa77e07959fdb651d2ae9bfca4fedd9ac69bc6d913",
+      "size": 62938398
+    },
+    {
       "version": "0.3.3",
       "date": "2026-12-25",
       "channel": "stable",
