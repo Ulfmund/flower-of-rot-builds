@@ -2,6 +2,115 @@
   "format": 1,
   "game": [
     {
+      "version": "0.3.9",
+      "date": "2026-12-26",
+      "channel": "stable",
+      "notes": "## New\n- **Fairy rings.** Each level now starts and ends in a glade of great mushrooms. Step into the ring, stand still for a breath, and you're elsewhere.\n- **The salt hall.** Closed all round, with a pool, a bed and candles that catch as she comes in. The left ring goes back up, the right one goes on down.\n- **There is company at the table.** They watch, and they have opinions. E talks to them. Their lines are placeholders.\n- **Blue-green rings** come in pairs inside a level, and a pair stays a pair for the whole trip.\n- A ring she knows shows a small sketch of where it leads.\n\n## Changed\n- **The world below is a new one again,** so a trip from 0.3.8 is over. The revolver and the hover stay.\n- E also turns the page in conversations.\n- The canary waits beside the ring into the hall.\n\n## Fixed\n- The world no longer ends in a straight black edge.",
+      "lines": [
+        {
+          "text": "**Fairy rings.** Each level now starts and ends in a glade of great mushrooms. Step into the ring, stand still for a breath, and you're elsewhere.",
+          "weight": "big",
+          "kind": "new",
+          "media": "ring"
+        },
+        {
+          "text": "**The salt hall.** Closed all round, with a pool, a bed and candles that catch as she comes in. The left ring goes back up, the right one goes on down.",
+          "weight": "big",
+          "kind": "new",
+          "media": "hall"
+        },
+        {
+          "text": "**There is company at the table.** They watch, and they have opinions. E talks to them. Their lines are placeholders.",
+          "weight": "big",
+          "kind": "new",
+          "media": "company"
+        },
+        {
+          "text": "**Blue-green rings** come in pairs inside a level, and a pair stays a pair for the whole trip.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "A ring she knows shows a small sketch of where it leads.",
+          "weight": "small",
+          "kind": "new"
+        },
+        {
+          "text": "**The world below is a new one again,** so a trip from 0.3.8 is over. The revolver and the hover stay.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "E also turns the page in conversations.",
+          "weight": "small",
+          "kind": "changed"
+        },
+        {
+          "text": "The canary waits beside the ring into the hall.",
+          "weight": "small",
+          "kind": "changed"
+        },
+        {
+          "text": "The world no longer ends in a straight black edge.",
+          "weight": "small",
+          "kind": "fixed"
+        }
+      ],
+      "media": [
+        {
+          "name": "ring",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.9/ring.mp4",
+          "sha256": "30c798b21961479eb8e11bb5596493a6c579878e0e8dec3e05b4cd8c1a3c9eb0",
+          "size": 2440831,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.5,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.9/ring.webp",
+            "sha256": "de10a428cf7da7a415544a0a25d908ba8da86cc7b5091299000e2965878d9d12",
+            "size": 61816
+          }
+        },
+        {
+          "name": "hall",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.9/hall.mp4",
+          "sha256": "9cc7d7ebcef2f0a2e2a8e0acca659870031a000c35df1b9a5dd07b109c9c8f27",
+          "size": 4063804,
+          "width": 1280,
+          "height": 720,
+          "seconds": 9.27,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.9/hall.webp",
+            "sha256": "6bae0ec12180ee36e7bcac1319688d489627f3e19687ebacc66dabc0e0cd6e50",
+            "size": 119708
+          }
+        },
+        {
+          "name": "company",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.9/company.mp4",
+          "sha256": "40b7fb3e89f2cf31bd79980b34d46afdcfeb14f013670321526ebf7534f73bb2",
+          "size": 2760949,
+          "width": 1280,
+          "height": 720,
+          "seconds": 10.0,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.9/company.webp",
+            "sha256": "9b79fbb784928b289e1d4639f1dfefd2d3f11a6b5ac55f64cd1fd94b43cf07c3",
+            "size": 81588
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.9/flower-of-rot-0.3.9-win64.zip",
+      "sha256": "c83b8458f7f4b52cb657fa9f7374e83247adad85c31c884dd3a69cadebe1dca0",
+      "size": 65178254
+    },
+    {
       "version": "0.3.8",
       "date": "2026-12-26",
       "channel": "stable",
