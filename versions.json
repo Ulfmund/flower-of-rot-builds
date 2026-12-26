@@ -2,6 +2,41 @@
   "format": 1,
   "game": [
     {
+      "version": "0.3.7",
+      "date": "2026-12-25",
+      "channel": "stable",
+      "notes": "## New\n- **Every sound in the game is new,** redone by our sound designer: spells, blows, creatures, water, menus.",
+      "lines": [
+        {
+          "text": "**Every sound in the game is new,** redone by our sound designer: spells, blows, creatures, water, menus.",
+          "weight": "big",
+          "kind": "new",
+          "media": "sounds"
+        }
+      ],
+      "media": [
+        {
+          "name": "sounds",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.7/sounds.mp4",
+          "sha256": "6014412c5b0a7724b2d3a8fea0f3c6bdc79ff3c0e57ec16eded5e760fcf67010",
+          "size": 5268906,
+          "width": 1280,
+          "height": 720,
+          "seconds": 11.67,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.7/sounds.webp",
+            "sha256": "48002200cff92ae15c897d18baf7c3d7537c5daf45db4a238cc7cd1a3d43b9c7",
+            "size": 43982
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.7/flower-of-rot-0.3.7-win64.zip",
+      "sha256": "f13dd687f0be89ea4ea56dfe49389f004aeb0cbd3e4e387754e2356d833d6e38",
+      "size": 64418218
+    },
+    {
       "version": "0.3.6",
       "date": "2026-12-25",
       "channel": "stable",
