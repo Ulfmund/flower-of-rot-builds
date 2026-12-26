@@ -2,6 +2,98 @@
   "format": 1,
   "game": [
     {
+      "version": "0.4.0",
+      "date": "2026-12-26",
+      "channel": "stable",
+      "notes": "## New\n- **The first level is a forest now,** the great pines that were felled long ago, still standing under the earth. Halls instead of caves.\n- **Every trip has its own season:** bare, snow, thaw, harvest or autumn. For now it only changes the look.\n- **Giants come down.** Cut one through and it creaks, leans and goes over.\n- **Which do you like better?** In the settings under Game, \"Trial: Felled Giants\" lets a cut giant fall, or hang from the roof. It can be changed while playing.\n\n## Changed\n- **The world below is a new one again,** so a trip from 0.3.9 is over. The revolver and the hover stay.\n- More open ground means longer shots, for them too.\n- A fire takes a stand of trees and dies down, not the whole level.",
+      "lines": [
+        {
+          "text": "**The first level is a forest now,** the great pines that were felled long ago, still standing under the earth. Halls instead of caves.",
+          "weight": "big",
+          "kind": "new",
+          "media": "forest"
+        },
+        {
+          "text": "**Every trip has its own season:** bare, snow, thaw, harvest or autumn. For now it only changes the look.",
+          "weight": "big",
+          "kind": "new",
+          "media": "seasons"
+        },
+        {
+          "text": "**Giants come down.** Cut one through and it creaks, leans and goes over.",
+          "weight": "big",
+          "kind": "new",
+          "media": "giant"
+        },
+        {
+          "text": "**Which do you like better?** In the settings under Game, \"Trial: Felled Giants\" lets a cut giant fall, or hang from the roof. It can be changed while playing.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**The world below is a new one again,** so a trip from 0.3.9 is over. The revolver and the hover stay.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "More open ground means longer shots, for them too.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "A fire takes a stand of trees and dies down, not the whole level.",
+          "weight": "small",
+          "kind": "changed"
+        }
+      ],
+      "media": [
+        {
+          "name": "forest",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.4.0/forest.mp4",
+          "sha256": "21b16a21b81e8241c6d7c4d47c5780a1db3269f4624a6ddd0f0c12135c44fff9",
+          "size": 2997090,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.03,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.4.0/forest.webp",
+            "sha256": "312cd12c1bd6bc99302f88b25fc5c8c6cf7083eb87ad602dcb1f1e00578d79ba",
+            "size": 85360
+          }
+        },
+        {
+          "name": "seasons",
+          "kind": "still",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.4.0/seasons.webp",
+          "sha256": "1f0a12bad5c25d6330dad197ee110ffe6bee22443ecc0fdc38cc19d4c0a9f601",
+          "size": 97160,
+          "width": 1280,
+          "height": 480
+        },
+        {
+          "name": "giant",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.4.0/giant.mp4",
+          "sha256": "8acb7a5e4463744b9c72ab339a3f59aaf8bdc2e1beabae0b412f2b39e1732587",
+          "size": 2026736,
+          "width": 1280,
+          "height": 720,
+          "seconds": 8.83,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.4.0/giant.webp",
+            "sha256": "d8b222e2e00926b32029b90c9a6d7afbeaa85a6897a2920bf8e11254c79e766f",
+            "size": 87540
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.4.0/flower-of-rot-0.4.0-win64.zip",
+      "sha256": "be678c58b6286352d46e95d5fb201e33565ae4f4bc67ff8594ae5bf445d94ef5",
+      "size": 65658446
+    },
+    {
       "version": "0.3.9",
       "date": "2026-12-26",
       "channel": "stable",
