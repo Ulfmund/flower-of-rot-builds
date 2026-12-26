@@ -2,6 +2,66 @@
   "format": 1,
   "game": [
     {
+      "version": "0.3.5",
+      "date": "2026-12-25",
+      "channel": "stable",
+      "notes": "## New\n- **Water moves.** Drop a stone in a pond, shoot into it or jump in: it splashes, and rings run out, come back from the banks and die down.\n- **Currents.** A waterfall stirs the pool under it, and the stream carries splinters, logs, bubbles and her.\n- Drops gather on a ledge before they fall, and thin puddles break into beads.\n- Kasey runs with a new stride, and her hair billows less.\n\n## Fixed\n- Waterfalls no longer pile up in pillars or throw sheets of water about.\n- The mist at the foot of a waterfall is no longer full of square holes.",
+      "lines": [
+        {
+          "text": "**Water moves.** Drop a stone in a pond, shoot into it or jump in: it splashes, and rings run out, come back from the banks and die down.",
+          "weight": "big",
+          "kind": "new",
+          "media": "rings"
+        },
+        {
+          "text": "**Currents.** A waterfall stirs the pool under it, and the stream carries splinters, logs, bubbles and her.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "Drops gather on a ledge before they fall, and thin puddles break into beads.",
+          "weight": "small",
+          "kind": "new"
+        },
+        {
+          "text": "Kasey runs with a new stride, and her hair billows less.",
+          "weight": "small",
+          "kind": "new"
+        },
+        {
+          "text": "Waterfalls no longer pile up in pillars or throw sheets of water about.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "The mist at the foot of a waterfall is no longer full of square holes.",
+          "weight": "medium",
+          "kind": "fixed"
+        }
+      ],
+      "media": [
+        {
+          "name": "rings",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.5/rings.mp4",
+          "sha256": "566eddedeba95ee64e93a596128f884251e3bbabb747aa652601680b759e53d8",
+          "size": 1819236,
+          "width": 1280,
+          "height": 720,
+          "seconds": 6.0,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.5/rings.webp",
+            "sha256": "864744d7ed53d928df13bba474df6f39ce68f462baa00258246e17cae93acd17",
+            "size": 29176
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.5/flower-of-rot-0.3.5-win64.zip",
+      "sha256": "0060f59ad828893b591b5c700b88405b4eeda04f467f68d24d63ab8fbb0ef8c6",
+      "size": 62992875
+    },
+    {
       "version": "0.3.4",
       "date": "2026-12-25",
       "channel": "stable",
