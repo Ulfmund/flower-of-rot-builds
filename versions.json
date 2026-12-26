@@ -2,6 +2,41 @@
   "format": 1,
   "game": [
     {
+      "version": "0.3.6",
+      "date": "2026-12-25",
+      "channel": "stable",
+      "notes": "## New\n- **Glowing ground burns her feet.** Run across a little of it and nothing happens. Stay, and the flame over her head fills and petals go. Water cools it.",
+      "lines": [
+        {
+          "text": "**Glowing ground burns her feet.** Run across a little of it and nothing happens. Stay, and the flame over her head fills and petals go. Water cools it.",
+          "weight": "big",
+          "kind": "new",
+          "media": "embers"
+        }
+      ],
+      "media": [
+        {
+          "name": "embers",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.6/embers.mp4",
+          "sha256": "6e765f9626d7faacb3202b127e5a7f01df8cf12166bb9fa0c131e3542c5aec1b",
+          "size": 1942598,
+          "width": 1280,
+          "height": 720,
+          "seconds": 6.8,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.6/embers.webp",
+            "sha256": "86bf45300b029f0be81844467f6b2a0349981e73d9af022e9a3352271b468f63",
+            "size": 22674
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.6/flower-of-rot-0.3.6-win64.zip",
+      "sha256": "66ec2d644541824a48fd535a31e16530be15e19e0ca3e665ea44b4747b3dbe5b",
+      "size": 62981322
+    },
+    {
       "version": "0.3.5",
       "date": "2026-12-25",
       "channel": "stable",
