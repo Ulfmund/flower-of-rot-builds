@@ -2,6 +2,49 @@
   "format": 1,
   "game": [
     {
+      "version": "0.4.1",
+      "date": "2026-12-26",
+      "channel": "stable",
+      "notes": "## Changed\n- **The camera is back as it was:** it answers the mouse at once, so what's aimed at stays put.\n- **A calmer camera to choose:** Settings, Game, Camera: \"near\" leans only a little way after the mouse, and slowly.\n- **Clearer signs over their heads.** Yellow ? means it heard something or is looking for Kasey, a flashing red ! means it has seen her, and nothing means it knows nothing.\n- **Felled giants fall.** The setting to try the other way is gone.",
+      "lines": [
+        {
+          "text": "**The camera is back as it was:** it answers the mouse at once, so what's aimed at stays put.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**A calmer camera to choose:** Settings, Game, Camera: \"near\" leans only a little way after the mouse, and slowly.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**Clearer signs over their heads.** Yellow ? means it heard something or is looking for Kasey, a flashing red ! means it has seen her, and nothing means it knows nothing.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "signs"
+        },
+        {
+          "text": "**Felled giants fall.** The setting to try the other way is gone.",
+          "weight": "medium",
+          "kind": "changed"
+        }
+      ],
+      "media": [
+        {
+          "name": "signs",
+          "kind": "still",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.4.1/signs.webp",
+          "sha256": "904ad501d69bd45ce33c0d6efac8644d5b564c417abd892f3d2e87c680dca1fc",
+          "size": 255976,
+          "width": 1936,
+          "height": 600
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.4.1/flower-of-rot-0.4.1-win64.zip",
+      "sha256": "ff7f5b353838c73c2a65adca1dcef9e265c6a27185e604b66b8bc44796d4f736",
+      "size": 65645914
+    },
+    {
       "version": "0.4.0",
       "date": "2026-12-26",
       "channel": "stable",
