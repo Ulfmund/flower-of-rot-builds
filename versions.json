@@ -2,6 +2,214 @@
   "format": 1,
   "game": [
     {
+      "version": "0.3.8",
+      "date": "2026-12-26",
+      "channel": "stable",
+      "notes": "## New\n- **You can see water move now.** Swirls, wakes and clouds of silt, and blood drifts off with the current.\n- **The Dogman has a new attack.** He goes still for three beats, then he runs. Don't let him get hold of you.\n- **Creatures have to find you.** They see, they hear, and they lose you behind a wall. A flower over a creature's head shows what it knows.\n- **Long slopes to slide down** in the Cutover, and more than one way to the next hollow.\n- **A hole in the bottom of a pool drains it,** and the pull takes her along.\n- **She forms out of faerie dust** where she wakes.\n- Blood, pitch, oil and mud stick to her, and water washes them off.\n- The tamer has new last words, and her canary flies to the middle of the hall.\n\n## Changed\n- **The world below is a new one,** so a trip from 0.3.7 is over. The revolver and the hover stay.\n- **The camera follows the cursor more calmly.** It sees as far as before.\n- **The Dogman's earthquake can be seen coming.** The floor lights up along its way, then teeth of rock run out from his pole.\n- **Slices in the air** carry her about 40% further.\n- **Fire burns creatures,** and most of them walk around it.\n- Big creatures break a little rock to get out of where they're stuck.\n- Borda floats up out of deep water.\n- Zone names stay longer.\n\n## Fixed\n- A flower no longer disappears when you put it on a key that has one. They change places.\n- Kasey and the creatures no longer flicker between two poses in tight, wet spots.\n- Crumbs of soil no longer keep her from dropping through a platform. F sweeps them off, too.\n- Blows no longer hit from farther away than they look.\n- The death card names what really killed her when the ground did.\n- The pale trunks that hung in the air are gone: they were left over from the trip before.",
+      "lines": [
+        {
+          "text": "**You can see water move now.** Swirls, wakes and clouds of silt, and blood drifts off with the current.",
+          "weight": "big",
+          "kind": "new",
+          "media": "wake"
+        },
+        {
+          "text": "**The Dogman has a new attack.** He goes still for three beats, then he runs. Don't let him get hold of you.",
+          "weight": "big",
+          "kind": "new",
+          "media": "slam"
+        },
+        {
+          "text": "**Creatures have to find you.** They see, they hear, and they lose you behind a wall. A flower over a creature's head shows what it knows.",
+          "weight": "big",
+          "kind": "new",
+          "media": "aware"
+        },
+        {
+          "text": "**Long slopes to slide down** in the Cutover, and more than one way to the next hollow.",
+          "weight": "big",
+          "kind": "new",
+          "media": "slopes"
+        },
+        {
+          "text": "**A hole in the bottom of a pool drains it,** and the pull takes her along.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**She forms out of faerie dust** where she wakes.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "Blood, pitch, oil and mud stick to her, and water washes them off.",
+          "weight": "small",
+          "kind": "new"
+        },
+        {
+          "text": "The tamer has new last words, and her canary flies to the middle of the hall.",
+          "weight": "small",
+          "kind": "new"
+        },
+        {
+          "text": "**The world below is a new one,** so a trip from 0.3.7 is over. The revolver and the hover stay.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**The camera follows the cursor more calmly.** It sees as far as before.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**The Dogman's earthquake can be seen coming.** The floor lights up along its way, then teeth of rock run out from his pole.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "quake"
+        },
+        {
+          "text": "**Slices in the air** carry her about 40% further.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**Fire burns creatures,** and most of them walk around it.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Big creatures break a little rock to get out of where they're stuck.",
+          "weight": "small",
+          "kind": "changed"
+        },
+        {
+          "text": "Borda floats up out of deep water.",
+          "weight": "small",
+          "kind": "changed"
+        },
+        {
+          "text": "Zone names stay longer.",
+          "weight": "small",
+          "kind": "changed"
+        },
+        {
+          "text": "A flower no longer disappears when you put it on a key that has one. They change places.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "Kasey and the creatures no longer flicker between two poses in tight, wet spots.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "Crumbs of soil no longer keep her from dropping through a platform. F sweeps them off, too.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "Blows no longer hit from farther away than they look.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "The death card names what really killed her when the ground did.",
+          "weight": "small",
+          "kind": "fixed"
+        },
+        {
+          "text": "The pale trunks that hung in the air are gone: they were left over from the trip before.",
+          "weight": "small",
+          "kind": "fixed"
+        }
+      ],
+      "media": [
+        {
+          "name": "wake",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.8/wake.mp4",
+          "sha256": "2cb7e06ffe670fba8e05fe95d5b38d1cfddbbffa5e8137828fd15efd9790957c",
+          "size": 2902615,
+          "width": 1280,
+          "height": 720,
+          "seconds": 6.83,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.8/wake.webp",
+            "sha256": "b9ccd234bf082f32459efe58d5e1d2f1281ac03b3deb7e9e712c190681e91ee2",
+            "size": 39348
+          }
+        },
+        {
+          "name": "slam",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.8/slam.mp4",
+          "sha256": "e1d6abec35a8b5fd0aae9f6b82db38ab21456783831ef008415f10e359fc3e96",
+          "size": 1919534,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.33,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.8/slam.webp",
+            "sha256": "55198848e7efa3e20e7abc777106c95b9971dbaec5e5dafa4ffc1dea7558b032",
+            "size": 37512
+          }
+        },
+        {
+          "name": "aware",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.8/aware.mp4",
+          "sha256": "bab4ef79e7fec121f64e33238287accb82032626e6505ad6bdc5ccbee5eb45d0",
+          "size": 1429411,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.5,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.8/aware.webp",
+            "sha256": "d5f6e268a6d061a4e5c105bd2e16eb284056285bf3eedd32142d9bb727bd5603",
+            "size": 23444
+          }
+        },
+        {
+          "name": "slopes",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.8/slopes.mp4",
+          "sha256": "2f7af0d819ac94f56f39868355febf21014c9e3d19cb3a99521a9f8a34e868b6",
+          "size": 2423378,
+          "width": 1280,
+          "height": 720,
+          "seconds": 7.1,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.8/slopes.webp",
+            "sha256": "451d4a9c441a851eec842a6f9c07387d911682030ad95a04748bf0d569769b5b",
+            "size": 26100
+          }
+        },
+        {
+          "name": "quake",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.8/quake.mp4",
+          "sha256": "8abf477d8f720e9b9ad4276cdcc5439e67a92c9b1d08465d1819dbc012ad8329",
+          "size": 3211203,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.6,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.8/quake.webp",
+            "sha256": "b0a3f2c9bf77a49ef23cc5d59a347df81a971971cdb94dd5a236d93ede061e79",
+            "size": 40690
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.3.8/flower-of-rot-0.3.8-win64.zip",
+      "sha256": "22fc63ee30bf2b5f1e64e13c84554896355e5bc64dd9d65087c279892489bcf5",
+      "size": 64763704
+    },
+    {
       "version": "0.3.7",
       "date": "2026-12-25",
       "channel": "stable",
