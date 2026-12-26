@@ -2,6 +2,51 @@
   "format": 1,
   "game": [
     {
+      "version": "0.4.2",
+      "date": "2026-12-26",
+      "channel": "stable",
+      "notes": "## Fixed\n- **No more dying to nothing after jumping over a Hodag.** It left spines standing where its charge had just been, small and easy to miss, and Kasey could come down on one. None lands where that jump takes her now.\n\n## Changed\n- **The Hodag's spines are to be seen:** larger, edged in red and glinting. They come loose on its back, tumble through the air and strike the ground before they are sharp.\n- **The Standard-Bearer has something new to say,** and Kasey answers.",
+      "lines": [
+        {
+          "text": "**No more dying to nothing after jumping over a Hodag.** It left spines standing where its charge had just been, small and easy to miss, and Kasey could come down on one. None lands where that jump takes her now.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "**The Hodag's spines are to be seen:** larger, edged in red and glinting. They come loose on its back, tumble through the air and strike the ground before they are sharp.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "spines"
+        },
+        {
+          "text": "**The Standard-Bearer has something new to say,** and Kasey answers.",
+          "weight": "medium",
+          "kind": "changed"
+        }
+      ],
+      "media": [
+        {
+          "name": "spines",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.4.2/spines.mp4",
+          "sha256": "d11bd1b9c465496574a2b83a7f47f32e012b86d6c69a39ed54bec71c93b750e1",
+          "size": 2448825,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.17,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.4.2/spines.webp",
+            "sha256": "268dbf565767a83ae2fb66ec8fc3804e89d79df6fc540f5259e051410ede1c0d",
+            "size": 63568
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.4.2/flower-of-rot-0.4.2-win64.zip",
+      "sha256": "8fd667c1205f7d17e998ae5d55b6c8a6c980042fc8951c6b14b088d08b822373",
+      "size": 65657089
+    },
+    {
       "version": "0.4.1",
       "date": "2026-12-26",
       "channel": "stable",
