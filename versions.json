@@ -2,6 +2,177 @@
   "format": 1,
   "game": [
     {
+      "version": "0.5.0",
+      "date": "2026-12-27",
+      "channel": "stable",
+      "notes": "## New\n- **The forest has four parts:** a living, a dead, a dry and a wet wood, laid out anew every trip, each with creatures of its own. They run into one another without a seam.\n- **Hector's Cabin.** A house in the woods, with room to walk to either side. Search the chest: goblins have had most of it, but not all. The old giants at the edge of the wood can be felled.\n- **Kasey and Krasimira are drawn twice as fine,** Kasey with a cap and a ponytail that catches the wind. It comes undone as she changes: Krasimira's hair is as long as she is tall, and never quite still.\n- **The fairy hall** in place of the salt rooms: twice as wide, with a mirror. Step into the pool to be healed and rid of whatever ails you.\n- **La Borda throws a lasso** at whoever hovers. She lives in the wet wood.\n- **The Dogman leaves a flower of health,** a second one beside your own, as full as yours was when you took it.\n\n## Changed\n- **Beams kick back.** A gale tears dust and leaves off the ground behind you.\n- **The forest's creatures are fewer and harder.** Hoop Snakes spit, Agropelters throw three times from up a tree, the lights flick fire.\n- **Every attack was checked:** it shows before it hurts, and hurts no farther than it shows. Heavy blows land heavier.\n- **Healing is rarer.** What grows in a nook doesn't mend any more: the pool does, and the Dogman's flower.\n- **The world below is a new one,** so a trip from 0.4.2 is over. The revolver and the hover stay.\n- Added secret area.",
+      "lines": [
+        {
+          "text": "**The forest has four parts:** a living, a dead, a dry and a wet wood, laid out anew every trip, each with creatures of its own. They run into one another without a seam.",
+          "weight": "big",
+          "kind": "new",
+          "media": "woods"
+        },
+        {
+          "text": "**Hector's Cabin.** A house in the woods, with room to walk to either side. Search the chest: goblins have had most of it, but not all. The old giants at the edge of the wood can be felled.",
+          "weight": "big",
+          "kind": "new",
+          "media": "cabin"
+        },
+        {
+          "text": "**Kasey and Krasimira are drawn twice as fine,** Kasey with a cap and a ponytail that catches the wind. It comes undone as she changes: Krasimira's hair is as long as she is tall, and never quite still.",
+          "weight": "big",
+          "kind": "new",
+          "media": "girls"
+        },
+        {
+          "text": "**The fairy hall** in place of the salt rooms: twice as wide, with a mirror. Step into the pool to be healed and rid of whatever ails you.",
+          "weight": "big",
+          "kind": "new",
+          "media": "hall"
+        },
+        {
+          "text": "**La Borda throws a lasso** at whoever hovers. She lives in the wet wood.",
+          "weight": "big",
+          "kind": "new",
+          "media": "lasso"
+        },
+        {
+          "text": "**The Dogman leaves a flower of health,** a second one beside your own, as full as yours was when you took it.",
+          "weight": "medium",
+          "kind": "new",
+          "media": "flowers"
+        },
+        {
+          "text": "**Beams kick back.** A gale tears dust and leaves off the ground behind you.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "beam"
+        },
+        {
+          "text": "**The forest's creatures are fewer and harder.** Hoop Snakes spit, Agropelters throw three times from up a tree, the lights flick fire.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**Every attack was checked:** it shows before it hurts, and hurts no farther than it shows. Heavy blows land heavier.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**Healing is rarer.** What grows in a nook doesn't mend any more: the pool does, and the Dogman's flower.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**The world below is a new one,** so a trip from 0.4.2 is over. The revolver and the hover stay.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Added secret area.",
+          "weight": "small",
+          "kind": "changed"
+        }
+      ],
+      "media": [
+        {
+          "name": "woods",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.0/woods.mp4",
+          "sha256": "7c64d6980896a3e8e5099fa53945f6bc4e12fad8d8f0e32af139fc13b66176c6",
+          "size": 5600975,
+          "width": 1280,
+          "height": 720,
+          "seconds": 10.17,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.0/woods.webp",
+            "sha256": "12ffa6c939436e6156000936b38f5412273d362b7a3cfce67a90df6975517ecf",
+            "size": 64780
+          }
+        },
+        {
+          "name": "cabin",
+          "kind": "still",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.0/cabin.webp",
+          "sha256": "c19e2390b21496b57e8bc0a87a5c1cb65e763fe18e2af250d72430ddf9c5d99a",
+          "size": 62206,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "name": "girls",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.0/girls.mp4",
+          "sha256": "484d92f40d993ed59d3bb58cdbfd70cf5bf7a67b85256b4666b9b0b44a2ede56",
+          "size": 3254280,
+          "width": 1280,
+          "height": 720,
+          "seconds": 8.33,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.0/girls.webp",
+            "sha256": "d8768edec2435de183068f33daee89a0733201acead61ee2413992c4988faeec",
+            "size": 48414
+          }
+        },
+        {
+          "name": "hall",
+          "kind": "still",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.0/hall.webp",
+          "sha256": "a669087a2b9f78804799c26402cb67f1f6a90b971de332e0527bd08aaebac2f2",
+          "size": 146738,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "name": "lasso",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.0/lasso.mp4",
+          "sha256": "f7784c4f735526e5ebcb3f3d8e4242211292efc0da0841172a4aabe9e35df052",
+          "size": 1650764,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.08,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.0/lasso.webp",
+            "sha256": "9f957b2e834155e382283a3e886a9136eb43c34e2183fe568b4ce0ecde1f2254",
+            "size": 46772
+          }
+        },
+        {
+          "name": "flowers",
+          "kind": "still",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.0/flowers.webp",
+          "sha256": "3b39fee7b145318d040dbda36539d664e825de636752a34f17d81b23b07a2791",
+          "size": 40506,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "name": "beam",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.0/beam.mp4",
+          "sha256": "25128179379bbc06b1c2d1afe2949314b2f2de8b09fb57588d42df78a5e6745d",
+          "size": 3630331,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.33,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.0/beam.webp",
+            "sha256": "e0ee3c63a8ee808058264b1a15597ad5a9746a31aad2b3155701c4b121877b0e",
+            "size": 46164
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.0/flower-of-rot-0.5.0-win64.zip",
+      "sha256": "1131f3524bdd5eb1d9fcef8bf4d3f285fd1f1ddf2191eb50fab57377eb384555",
+      "size": 67046017
+    },
+    {
       "version": "0.4.2",
       "date": "2026-12-26",
       "channel": "stable",
