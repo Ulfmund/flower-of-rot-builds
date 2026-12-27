@@ -2,6 +2,172 @@
   "format": 1,
   "game": [
     {
+      "version": "0.5.1",
+      "date": "2026-12-27",
+      "channel": "stable",
+      "notes": "## New\n- **Come down fast and you slide:** very far on ice, far on snow, a little on rock, and whatever lies there flies up behind you. Icy slopes pull you along.\n- **A shop in the fairy hall.** Petals and flowers for crystallized blood, others in every hall. Under the tree, one of three blessings is yours for nothing.\n- **Snow piles up,** and keeps your tracks.\n\n## Changed\n- **Krasimira's hair is one body that billows,** and grows out of her head as it should.\n- **La Borda's lasso reaches you on foot as well.** It goes to where you were: get away from there.\n- **Firestorms run smoothly.** Embers burn out, and the graphics card draws them.\n- **The world goes on out of sight.** A fire you fly away from burns on, and out. It used to wait for you.\n- **Boats float on the water in front of them,** and go down with it.\n- **Crystallized blood is red.**\n- Steps are heard when a foot comes down. Sliding sounds like sliding.\n- Bullets are no longer found in the hall, but a little more often in places that are hard to reach. The chest in the cabin shows what you got.\n- You can stand by Valcazmis's couch.\n- **The world below is a new one,** so a trip from 0.5.0 is over. The revolver and the hover stay.",
+      "lines": [
+        {
+          "text": "**Come down fast and you slide:** very far on ice, far on snow, a little on rock, and whatever lies there flies up behind you. Icy slopes pull you along.",
+          "weight": "big",
+          "kind": "new",
+          "media": "landing"
+        },
+        {
+          "text": "**A shop in the fairy hall.** Petals and flowers for crystallized blood, others in every hall. Under the tree, one of three blessings is yours for nothing.",
+          "weight": "big",
+          "kind": "new",
+          "media": "stall"
+        },
+        {
+          "text": "**Snow piles up,** and keeps your tracks.",
+          "weight": "big",
+          "kind": "new",
+          "media": "snowfall"
+        },
+        {
+          "text": "**Krasimira's hair is one body that billows,** and grows out of her head as it should.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "mane"
+        },
+        {
+          "text": "**La Borda's lasso reaches you on foot as well.** It goes to where you were: get away from there.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "cord"
+        },
+        {
+          "text": "**Firestorms run smoothly.** Embers burn out, and the graphics card draws them.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**The world goes on out of sight.** A fire you fly away from burns on, and out. It used to wait for you.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**Boats float on the water in front of them,** and go down with it.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "ship"
+        },
+        {
+          "text": "**Crystallized blood is red.**",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Steps are heard when a foot comes down. Sliding sounds like sliding.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Bullets are no longer found in the hall, but a little more often in places that are hard to reach. The chest in the cabin shows what you got.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "You can stand by Valcazmis's couch.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**The world below is a new one,** so a trip from 0.5.0 is over. The revolver and the hover stay.",
+          "weight": "medium",
+          "kind": "changed"
+        }
+      ],
+      "media": [
+        {
+          "name": "landing",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.1/landing.mp4",
+          "sha256": "b6f9542114d3d1555e526a46587a1b13b8b30f1679b984ab8a7d5b805d31ea2e",
+          "size": 3931923,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.35,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.1/landing.webp",
+            "sha256": "96cf12fb4d89cc4a6813ddb6f09c681723214514e2288ab231f34bdeb7c461fe",
+            "size": 85930
+          }
+        },
+        {
+          "name": "stall",
+          "kind": "still",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.1/stall.webp",
+          "sha256": "346ad99eb2d50596a81642c24f502e726244198ded9ce23d73f5dcbf1736dbe9",
+          "size": 138240,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "name": "snowfall",
+          "kind": "still",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.1/snowfall.webp",
+          "sha256": "700725ed41a448c73e55b155402c13f22beea743b9142017b10f7672f3d7a9d4",
+          "size": 95824,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "name": "mane",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.1/mane.mp4",
+          "sha256": "000ccdbe9c2e07c7a24005d26d7dc76f2bd1460eea0f688e43922a83815cba58",
+          "size": 1573724,
+          "width": 1280,
+          "height": 720,
+          "seconds": 8.42,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.1/mane.webp",
+            "sha256": "9a70aab89557c0096a7a3f9699c41262b20e6720d0571e514103984d4feb3182",
+            "size": 20860
+          }
+        },
+        {
+          "name": "cord",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.1/cord.mp4",
+          "sha256": "28bf51af00167eca5fda9f3a2a424396dcc8bd400adb68d36b44c99aee0787ed",
+          "size": 1086692,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.42,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.1/cord.webp",
+            "sha256": "2b3c6e378231b9646003b6cd526cb6431bc42800d8f8f13810cfd13d96604877",
+            "size": 24682
+          }
+        },
+        {
+          "name": "ship",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.1/ship.mp4",
+          "sha256": "789688b88ffc85e7e39a10dcf784280c0e1d1b73172f41e4e9e6a00027f9f02c",
+          "size": 3477716,
+          "width": 1280,
+          "height": 720,
+          "seconds": 11.33,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.1/ship.webp",
+            "sha256": "58aaecb1af45f990f3f128de1933b9270a80caf2b4bc4488607ce9dcd58a7d37",
+            "size": 47944
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.5.1/flower-of-rot-0.5.1-win64.zip",
+      "sha256": "afe33b11ab3f6d95cf08e75137630c531f905641c063c8ba7bccf04e17991996",
+      "size": 67338437
+    },
+    {
       "version": "0.5.0",
       "date": "2026-12-27",
       "channel": "stable",
