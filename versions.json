@@ -2,6 +2,167 @@
   "format": 1,
   "game": [
     {
+      "version": "0.6.0",
+      "date": "2026-12-27",
+      "channel": "stable",
+      "notes": "## New\n- **Every flower has a nature:** 27 plants, each with something it does by itself. Moonflower forks and casts in a crown, Bluebell says everything twice, Jewelweed kicks. The card shows the flower at work before you take it.\n- **Mana.** Each flower has its own store, refill and aim, and goes on refilling while it's put away. A petal that costs more than the whole store won't fire, and may go off in your face.\n- **Kasey's whole body aims,** standing, running and in the air, with the wand and the revolver.\n- **The Fae essence.** Creatures forget you, and go for each other.\n- **Petals that work on petals:** Posy casts the next two at once, Runner repeats the last, Offshoot copies its neighbour. Go and break something.\n- **More petals:** Oak throws things down, Thorn hurts more, Mint casts sooner, Tithe takes blood, and others.\n\n## Changed\n- **Health is ten points to a petal,** eaten away bit by bit. You begin with three petals, small things hurt, and big things hurt a lot.\n- **Most creatures stand your light shots and come on.** The light ones still go flying.\n- **The flowers in the Drowned Cedars are guarded.**\n- Quicken only makes spells faster, Swell only larger. Scatter keeps its full strength, and makes you wait longer.\n- Casting in the air looks different from casting on the ground, and Kasey braces when skidding.\n- The revolver looks like a revolver.\n- A health petal also counts for every flower of health you find later.\n- A trip from 0.5.1 goes on where you left it.",
+      "lines": [
+        {
+          "text": "**Every flower has a nature:** 27 plants, each with something it does by itself. Moonflower forks and casts in a crown, Bluebell says everything twice, Jewelweed kicks. The card shows the flower at work before you take it.",
+          "weight": "big",
+          "kind": "new",
+          "media": "find"
+        },
+        {
+          "text": "**Mana.** Each flower has its own store, refill and aim, and goes on refilling while it's put away. A petal that costs more than the whole store won't fire, and may go off in your face.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**Kasey's whole body aims,** standing, running and in the air, with the wand and the revolver.",
+          "weight": "big",
+          "kind": "new",
+          "media": "aim"
+        },
+        {
+          "text": "**The Fae essence.** Creatures forget you, and go for each other.",
+          "weight": "big",
+          "kind": "new",
+          "media": "fae"
+        },
+        {
+          "text": "**Petals that work on petals:** Posy casts the next two at once, Runner repeats the last, Offshoot copies its neighbour. Go and break something.",
+          "weight": "big",
+          "kind": "new",
+          "media": "broken"
+        },
+        {
+          "text": "**More petals:** Oak throws things down, Thorn hurts more, Mint casts sooner, Tithe takes blood, and others.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**Health is ten points to a petal,** eaten away bit by bit. You begin with three petals, small things hurt, and big things hurt a lot.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**Most creatures stand your light shots and come on.** The light ones still go flying.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "stands"
+        },
+        {
+          "text": "**The flowers in the Drowned Cedars are guarded.**",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Quicken only makes spells faster, Swell only larger. Scatter keeps its full strength, and makes you wait longer.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Casting in the air looks different from casting on the ground, and Kasey braces when skidding.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "The revolver looks like a revolver.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "A health petal also counts for every flower of health you find later.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "A trip from 0.5.1 goes on where you left it.",
+          "weight": "medium",
+          "kind": "changed"
+        }
+      ],
+      "media": [
+        {
+          "name": "find",
+          "kind": "still",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.6.0/find.webp",
+          "sha256": "f71486b4980c8d13d94915c46a5e7198702e5ec94883c022d3469a95b38c5d44",
+          "size": 116178,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "name": "aim",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.6.0/aim.mp4",
+          "sha256": "56beac3f7d8f8c37b6c783f79e2c9de5fbebb2005be5dfce9eb67b8b1808a4d1",
+          "size": 4864576,
+          "width": 1280,
+          "height": 720,
+          "seconds": 8.67,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.6.0/aim.webp",
+            "sha256": "04fb4f88a07977aa9716c8cad3ca49b39c29f2a09a440e137a6405b48f909185",
+            "size": 46342
+          }
+        },
+        {
+          "name": "fae",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.6.0/fae.mp4",
+          "sha256": "3a88e8be8a891ceeb428853f1f3034cb8fd6aa3f9cab2ed93ebf741ddc843ca5",
+          "size": 3680221,
+          "width": 1280,
+          "height": 720,
+          "seconds": 6.67,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.6.0/fae.webp",
+            "sha256": "f6aaf49dcf369b31e9605f5688890318ab008d3bd026ecbf6580b3e7a85ab0f6",
+            "size": 57826
+          }
+        },
+        {
+          "name": "broken",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.6.0/broken.mp4",
+          "sha256": "f20922bad4f1a47a59d57cb52e1b36cf411ea8d478d9f5bfdef5ebc2fa8e1612",
+          "size": 4772142,
+          "width": 1280,
+          "height": 720,
+          "seconds": 6.67,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.6.0/broken.webp",
+            "sha256": "3e3106357c9dd01e0cee40c26bcf37483b7ed3c81ff119eaf201b8ecfa2f33f3",
+            "size": 70060
+          }
+        },
+        {
+          "name": "stands",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.6.0/stands.mp4",
+          "sha256": "2786f479b1ab2e3bb1b71e9d27b8415c811a5755c14be07ca15161c0db7dc3c4",
+          "size": 3940613,
+          "width": 1280,
+          "height": 720,
+          "seconds": 7.0,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.6.0/stands.webp",
+            "sha256": "9f65b294247bcd22d853bbc84910902917a6f285e23b06bbfc944753637dffd1",
+            "size": 60560
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.6.0/flower-of-rot-0.6.0-win64.zip",
+      "sha256": "5687fe0674a350036cadbf8d03862adbb34030d0ccccaf9d95a0c68038c329ab",
+      "size": 71436541
+    },
+    {
       "version": "0.5.1",
       "date": "2026-12-27",
       "channel": "stable",
