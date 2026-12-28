@@ -2,6 +2,179 @@
   "format": 1,
   "game": [
     {
+      "version": "0.7.0",
+      "date": "2026-12-28",
+      "channel": "stable",
+      "notes": "## New\n- **Under the root sky.** Beneath the Old Workings, one hall as high as the night, and the stars are the roots of the Cedars above.\n- **The slide-rock bolter** hangs on by its tail over the way out, until somebody walks under it.\n- **The whirling whimpus** stands and waits, and then spins.\n- **The tripodero** goes up on its legs to shoot, and comes down again.\n- **The hangdown** drops off its branch, and climbs back up.\n\n## Changed\n- **Early flowers have a catch.** Some hold a lot and hardly refill, some spray, some are slow, some come back at you. The harder one hits, the thirstier it is.\n- **Mana and aim have numbers** beside their bars, on the card and in the garden.\n- **The death recap waits for you:** Again and Main Menu come up at once, Tab opens the rest, and the film goes on until the body lies still.\n- Kasey's and Krasimira's hair stretches and squashes as they move.\n- A bough always creaks a full second before it falls on you.\n- La Borda no longer waits near the way in.\n\n## Fixed\n- Nothing can hurt Kasey while a fairy ring has her as dust.\n- Trips from 0.6.0 are over, because the world has changed. On a Story you keep what you had won.",
+      "lines": [
+        {
+          "text": "**Under the root sky.** Beneath the Old Workings, one hall as high as the night, and the stars are the roots of the Cedars above.",
+          "weight": "big",
+          "kind": "new",
+          "media": "rootsky"
+        },
+        {
+          "text": "**The slide-rock bolter** hangs on by its tail over the way out, until somebody walks under it.",
+          "weight": "big",
+          "kind": "new",
+          "media": "bolter"
+        },
+        {
+          "text": "**The whirling whimpus** stands and waits, and then spins.",
+          "weight": "big",
+          "kind": "new",
+          "media": "whimpus"
+        },
+        {
+          "text": "**The tripodero** goes up on its legs to shoot, and comes down again.",
+          "weight": "big",
+          "kind": "new",
+          "media": "tripodero"
+        },
+        {
+          "text": "**The hangdown** drops off its branch, and climbs back up.",
+          "weight": "big",
+          "kind": "new",
+          "media": "hangdown"
+        },
+        {
+          "text": "**Early flowers have a catch.** Some hold a lot and hardly refill, some spray, some are slow, some come back at you. The harder one hits, the thirstier it is.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**Mana and aim have numbers** beside their bars, on the card and in the garden.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "numbers"
+        },
+        {
+          "text": "**The death recap waits for you:** Again and Main Menu come up at once, Tab opens the rest, and the film goes on until the body lies still.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Kasey's and Krasimira's hair stretches and squashes as they move.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "A bough always creaks a full second before it falls on you.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "La Borda no longer waits near the way in.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Nothing can hurt Kasey while a fairy ring has her as dust.",
+          "weight": "small",
+          "kind": "fixed"
+        },
+        {
+          "text": "Trips from 0.6.0 are over, because the world has changed. On a Story you keep what you had won.",
+          "weight": "small",
+          "kind": "fixed"
+        }
+      ],
+      "media": [
+        {
+          "name": "rootsky",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.7.0/rootsky.mp4",
+          "sha256": "d6ab88f928209fc31fd16616ad907e958288e6f73ed7d0b59269179d7b52875a",
+          "size": 4738083,
+          "width": 1280,
+          "height": 720,
+          "seconds": 8.67,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.7.0/rootsky.webp",
+            "sha256": "956a4fa1764fe9c54331dffd1da41050d6123ac9ff8710c91283d3574b0f982e",
+            "size": 67046
+          }
+        },
+        {
+          "name": "bolter",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.7.0/bolter.mp4",
+          "sha256": "8e10d2087c73cf16d35b8c21c8945ef74115b2a24b068199af8caabe96cd1011",
+          "size": 3852080,
+          "width": 1280,
+          "height": 720,
+          "seconds": 7.33,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.7.0/bolter.webp",
+            "sha256": "c3fc52bfd14cdc59146ba8b932ff7e4bf91461b3b78be47c9f3d8a6e8614b2e7",
+            "size": 60500
+          }
+        },
+        {
+          "name": "whimpus",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.7.0/whimpus.mp4",
+          "sha256": "1f56523763266fcf44472cda7d3e6e698458d3e8950b5f118216aecbbf36eac7",
+          "size": 3184962,
+          "width": 1280,
+          "height": 720,
+          "seconds": 6.67,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.7.0/whimpus.webp",
+            "sha256": "dcef65efb2963805aae5dd36a245a30272de35ed6c57849ac677f63c79b12146",
+            "size": 64588
+          }
+        },
+        {
+          "name": "tripodero",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.7.0/tripodero.mp4",
+          "sha256": "ebbe6ab32664e7023fc726d873d797b0d554a3b6daf07a5bf365be4e26a941d9",
+          "size": 3214401,
+          "width": 1280,
+          "height": 720,
+          "seconds": 6.67,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.7.0/tripodero.webp",
+            "sha256": "6ab18e8c478096918d80b66a1a3b0c628d2637a44603a3eb2d91b24670baaaa2",
+            "size": 71326
+          }
+        },
+        {
+          "name": "hangdown",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.7.0/hangdown.mp4",
+          "sha256": "fef77411a6639ae490f3df7d322261a2ab774c1573ed2fde4df4c4861a2b3817",
+          "size": 3545161,
+          "width": 1280,
+          "height": 720,
+          "seconds": 7.0,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.7.0/hangdown.webp",
+            "sha256": "051ebd150274e1555576baf46916b38d0f607d5234c337387a422ad7cd1b2d9e",
+            "size": 63864
+          }
+        },
+        {
+          "name": "numbers",
+          "kind": "still",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.7.0/numbers.webp",
+          "sha256": "82366184a9c35aaa9aa8003e38b6345a1a550d712e89ae3091c8457745c28fde",
+          "size": 66112,
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.7.0/flower-of-rot-0.7.0-win64.zip",
+      "sha256": "02ccee1900a8f030a9606b878cf1c7f960f69816c665098f5dd1ee4eb29000c2",
+      "size": 72203151
+    },
+    {
       "version": "0.6.0",
       "date": "2026-12-27",
       "channel": "stable",
