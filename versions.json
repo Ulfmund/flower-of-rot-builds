@@ -2,6 +2,147 @@
   "format": 1,
   "game": [
     {
+      "version": "0.8.0",
+      "date": "2026-12-28",
+      "channel": "stable",
+      "notes": "## New\n- **The gate.** Kill the Dogman and the gate behind him opens.\n- **The fiends** come out of it. The longer it stays open, the more of the world they take, until your trip ends. Kill him or leave him: it's up to you.\n- **Behind the gate** is their prison, and at the far end a petal of health for every flower of health you have.\n- **An old soldier** and his horse. He sells bullets, a shield and more, but he wants trophies from dead fiends for his best things. Don't point your gun at him.\n- **A shield** for Kasey, if you can afford it.\n- **A new petal: Echo.** It casts the next Form again a moment later, from the same spot.\n- **Drop a flower:** drag it out of the garden.\n\n## Changed\n- **Plain words.** Petals, flower traits, dares and settings are all described again, so that you can read them at a glance.\n- **Linger** only makes things last longer now. It no longer repeats Bursts: Echo does that.\n- When Kasey dies, the flowers she can't keep turn to dust with her.\n- Loose petals are rare now. The fairy hall is the place to get them.\n\n## Fixed\n- Trips from 0.7.0 are over, because the world has changed. In Story you keep what you had won.",
+      "lines": [
+        {
+          "text": "**The gate.** Kill the Dogman and the gate behind him opens.",
+          "weight": "big",
+          "kind": "new",
+          "media": "gate"
+        },
+        {
+          "text": "**The fiends** come out of it. The longer it stays open, the more of the world they take, until your trip ends. Kill him or leave him: it's up to you.",
+          "weight": "big",
+          "kind": "new",
+          "media": "fiends"
+        },
+        {
+          "text": "**Behind the gate** is their prison, and at the far end a petal of health for every flower of health you have.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**An old soldier** and his horse. He sells bullets, a shield and more, but he wants trophies from dead fiends for his best things. Don't point your gun at him.",
+          "weight": "big",
+          "kind": "new",
+          "media": "soldier"
+        },
+        {
+          "text": "**A shield** for Kasey, if you can afford it.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**A new petal: Echo.** It casts the next Form again a moment later, from the same spot.",
+          "weight": "big",
+          "kind": "new",
+          "media": "echo"
+        },
+        {
+          "text": "**Drop a flower:** drag it out of the garden.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**Plain words.** Petals, flower traits, dares and settings are all described again, so that you can read them at a glance.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**Linger** only makes things last longer now. It no longer repeats Bursts: Echo does that.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "When Kasey dies, the flowers she can't keep turn to dust with her.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Loose petals are rare now. The fairy hall is the place to get them.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Trips from 0.7.0 are over, because the world has changed. In Story you keep what you had won.",
+          "weight": "small",
+          "kind": "fixed"
+        }
+      ],
+      "media": [
+        {
+          "name": "gate",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.0/gate.mp4",
+          "sha256": "ad03e79949b5efe95a07f4284f21741d49c74b840c59edb89fc03365d935090e",
+          "size": 3244536,
+          "width": 1280,
+          "height": 720,
+          "seconds": 6.0,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.0/gate.webp",
+            "sha256": "8684446b77b8f7f936d1dc63454cec70e36c624b467b97ddde592fc50a774c2a",
+            "size": 55360
+          }
+        },
+        {
+          "name": "fiends",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.0/fiends.mp4",
+          "sha256": "547f3105d22738ae4c49a208a2eb28df85c75732ac7ab9c3996b3a3cf88d8cc6",
+          "size": 2661726,
+          "width": 1280,
+          "height": 720,
+          "seconds": 7.33,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.0/fiends.webp",
+            "sha256": "a523f18809089da428d1f22d56a23c9cf2db945b18445354277e8878fc12974f",
+            "size": 49858
+          }
+        },
+        {
+          "name": "soldier",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.0/soldier.mp4",
+          "sha256": "28fcae9b137f242e7598f7fec52e31da7d3f7bd9fbecb51ac8e03ef29c2eae44",
+          "size": 1034440,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.67,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.0/soldier.webp",
+            "sha256": "a06d6a58e74cfc6344274f4bca4d91f09c2eb3e3c54dda85c60b77fd745343a7",
+            "size": 56544
+          }
+        },
+        {
+          "name": "echo",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.0/echo.mp4",
+          "sha256": "b3519f488e5036027efe8713028ffdf331a8570997d1f3f6d1a96432d398f2e3",
+          "size": 4739074,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.83,
+          "sound": true,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.0/echo.webp",
+            "sha256": "11f94acf16ea5c76508dc18a75ed2f14c05e976a910561dda1df1b35297b74c9",
+            "size": 61770
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.0/flower-of-rot-0.8.0-win64.zip",
+      "sha256": "e0a1cbcd2c0ce7b33396dc0cc4da5535e4f2b213199cfba69ded3dc23c1e1a4a",
+      "size": 73628817
+    },
+    {
       "version": "0.7.0",
       "date": "2026-12-28",
       "channel": "stable",
