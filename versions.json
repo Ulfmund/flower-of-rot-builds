@@ -2,6 +2,165 @@
   "format": 1,
   "game": [
     {
+      "version": "0.8.1",
+      "date": "2026-12-29",
+      "channel": "stable",
+      "notes": "## New\n- **New paths every trip.** The Cutover and the Drowned Cedars are laid out differently each time. The Cedars can be on either side, and they come in seven shapes.\n- **The Dogman's door is much lower**, and there are no fairy rings in his zone anymore.\n- **Shoot falling boughs down** before they fall on you.\n\n## Changed\n- **Hounds work together.** A second hound no longer knocks you free. It grabs on too, and it's harder to shake them off.\n- **Geysers** look as dangerous as they are.\n- **Your wand shows every petal the next shot will use**, outlined in gold.\n- On the Tab screen, small arrows show the order of your petals.\n- Great trees can be walked past all the way up. Boughs you can stand on have an outline.\n- The backdrop now changes smoothly between the mine and the roots.\n- The fairy hall is calmer where you come in, and the first guest tells you where to heal.\n- Wasps are bigger, with yellow and black stripes.\n- Waterfalls are quieter and steadier.\n- The near camera is now the default, and screen shake is set to 75%. If you've changed either one, your setting stays.\n\n## Fixed\n- Boughs no longer get stuck on the way down.\n- The Dogman no longer goes missing.\n- Kasey swims properly after shooting underwater.\n- Light beams no longer pop in and out.\n- Autumn leaves no longer blow across cave walls.\n- Trips from 0.8.0 are over, because the world has changed. In Story you keep what you had won.",
+      "lines": [
+        {
+          "text": "**New paths every trip.** The Cutover and the Drowned Cedars are laid out differently each time. The Cedars can be on either side, and they come in seven shapes.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**The Dogman's door is much lower**, and there are no fairy rings in his zone anymore.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**Shoot falling boughs down** before they fall on you.",
+          "weight": "big",
+          "kind": "new",
+          "media": "boughs"
+        },
+        {
+          "text": "**Hounds work together.** A second hound no longer knocks you free. It grabs on too, and it's harder to shake them off.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "hounds"
+        },
+        {
+          "text": "**Geysers** look as dangerous as they are.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "geyser"
+        },
+        {
+          "text": "**Your wand shows every petal the next shot will use**, outlined in gold.",
+          "weight": "small",
+          "kind": "changed"
+        },
+        {
+          "text": "On the Tab screen, small arrows show the order of your petals.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Great trees can be walked past all the way up. Boughs you can stand on have an outline.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "The backdrop now changes smoothly between the mine and the roots.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "The fairy hall is calmer where you come in, and the first guest tells you where to heal.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Wasps are bigger, with yellow and black stripes.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Waterfalls are quieter and steadier.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "The near camera is now the default, and screen shake is set to 75%. If you've changed either one, your setting stays.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Boughs no longer get stuck on the way down.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "The Dogman no longer goes missing.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "Kasey swims properly after shooting underwater.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "Light beams no longer pop in and out.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "Autumn leaves no longer blow across cave walls.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "Trips from 0.8.0 are over, because the world has changed. In Story you keep what you had won.",
+          "weight": "small",
+          "kind": "fixed"
+        }
+      ],
+      "media": [
+        {
+          "name": "boughs",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.1/boughs.mp4",
+          "sha256": "51bbd0e1b8fae0e610da2e8d533dc9683ead3d02e0be20f2779b1026857a7133",
+          "size": 1134227,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.27,
+          "sound": false,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.1/boughs.webp",
+            "sha256": "4db3546260eeae589ea43357b63a22219b07c96b90c82b1cafe5c46559f03078",
+            "size": 27336
+          }
+        },
+        {
+          "name": "hounds",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.1/hounds.mp4",
+          "sha256": "5d29d35ae8de592365ff92202ee55a6ab73709cbe597f3788b1914a8e8afe547",
+          "size": 2042597,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.33,
+          "sound": false,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.1/hounds.webp",
+            "sha256": "21fd49c7ebd6563446c4e265a335b0836fd9f392c8109899af589bf657d63539",
+            "size": 36290
+          }
+        },
+        {
+          "name": "geyser",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.1/geyser.mp4",
+          "sha256": "e6d985b5fc319c3837272a0b737e46ad059955894206dfd41fe3b1c776ff4d4e",
+          "size": 1591907,
+          "width": 1280,
+          "height": 720,
+          "seconds": 5.5,
+          "sound": false,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.1/geyser.webp",
+            "sha256": "7e0e3c75ea3a2f043f6ba9594c3756005da2e4f2040a2238d4f90941f6382f3c",
+            "size": 29536
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.1/flower-of-rot-0.8.1-win64.zip",
+      "sha256": "471db94f04fd1321fec7ff3a7c175ef7467029db9bce9e6313e717054048c9b3",
+      "size": 73867248
+    },
+    {
       "version": "0.8.0",
       "date": "2026-12-28",
       "channel": "stable",
