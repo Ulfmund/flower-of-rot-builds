@@ -2,6 +2,61 @@
   "format": 1,
   "game": [
     {
+      "version": "0.8.2",
+      "date": "2026-12-29",
+      "channel": "stable",
+      "notes": "## Fixed\n- **Ladders and climbing ledges can't be destroyed anymore.** Before, a fire could burn away the only way out.\n- Deep snow no longer blocks the way up through a shaft.\n- Kasey walks onto the jetty by the cabin, not underneath it into the lake.\n- John Rotter no longer disappears just as you arrive.\n- When your gun is empty, it shows a bullet and a 0.",
+      "lines": [
+        {
+          "text": "**Ladders and climbing ledges can't be destroyed anymore.** Before, a fire could burn away the only way out.",
+          "weight": "big",
+          "kind": "fixed",
+          "media": "ladder"
+        },
+        {
+          "text": "Deep snow no longer blocks the way up through a shaft.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "Kasey walks onto the jetty by the cabin, not underneath it into the lake.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "John Rotter no longer disappears just as you arrive.",
+          "weight": "medium",
+          "kind": "fixed"
+        },
+        {
+          "text": "When your gun is empty, it shows a bullet and a 0.",
+          "weight": "medium",
+          "kind": "fixed"
+        }
+      ],
+      "media": [
+        {
+          "name": "ladder",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.2/ladder.mp4",
+          "sha256": "6cfe62830d660c83db3e2aa5a4963ddf7d3bfa6a0ad1ab6da61cf85248bafa13",
+          "size": 1516579,
+          "width": 1280,
+          "height": 720,
+          "seconds": 7.4,
+          "sound": false,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.2/ladder.webp",
+            "sha256": "ae6a29518eee64284532504b8daa9336f735afc402c5787300248beeb9d83331",
+            "size": 27846
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.2/flower-of-rot-0.8.2-win64.zip",
+      "sha256": "d00b89123bdbc6218e63819e3bf42dca65ae9a58bb9c5e688ce9c6a6318fb7bf",
+      "size": 73874899
+    },
+    {
       "version": "0.8.1",
       "date": "2026-12-29",
       "channel": "stable",
