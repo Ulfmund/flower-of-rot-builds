@@ -2,6 +2,15 @@
   "format": 1,
   "game": [
     {
+      "version": "0.8.6",
+      "date": "2026-12-30",
+      "channel": "stable",
+      "notes": "## Changed\n- **Longer talks in the fairy hall,** with Valcazmis and the Standard-Bearer.\n- **Live Wire is out for now.** If you already have it, you keep it until your trip ends.\n- Clearer descriptions for Firebrand and Millstone.\n\n## Fixed\n- **You can't walk out in the middle of the Tamer's fight anymore.** The gates are solid until it's over.\n- **Scalding steam in the Tamer's fight glows hot now.** It used to look like harmless dust.\n- The death screen no longer says \"Crushed by self\" when faeries drop a bough on you.",
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.6/flower-of-rot-0.8.6-win64.zip",
+      "sha256": "c822aaa370c27e652f768bdca825d0af6c709a15139346a0a9d9865e689960bd",
+      "size": 74164401
+    },
+    {
       "version": "0.8.5",
       "date": "2026-12-30",
       "channel": "stable",
