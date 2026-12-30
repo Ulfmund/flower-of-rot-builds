@@ -2,6 +2,115 @@
   "format": 1,
   "game": [
     {
+      "version": "0.8.5",
+      "date": "2026-12-30",
+      "channel": "stable",
+      "notes": "## New\n- **New wands wake up.** The petals appear one by one, the mana bar fills, and a ping tells you it's ready. The revolver loads its rounds the same way.\n- **Boughs hang on ropes now.** Walk under one and two small faeries show up to cut it down.\n- **New talks in the fairy hall,** with Valcazmis and the Standard-Bearer.\n\n## Changed\n- **John Rotter looks like a trader now.** He has a lantern and a camp, and his rifle stays on his back until you make him angry. His prices show the trophies he wants.\n- **Perks and Essences have shorter, clearer descriptions.**\n- **Salamander** only makes you immune to fire now. Casting fire while you burn is its own perk, Firebrand.\n- **Lake Daughter is now Gills,** and only lets you breathe water. Casting lightning while you're wet is its own perk, Live Wire.\n- The controls list says \"Jump\" until you learn to fly.\n\n## Fixed\n- Sparkles no longer hide Kasey at the start.",
+      "lines": [
+        {
+          "text": "**New wands wake up.** The petals appear one by one, the mana bar fills, and a ping tells you it's ready. The revolver loads its rounds the same way.",
+          "weight": "big",
+          "kind": "new",
+          "media": "wand"
+        },
+        {
+          "text": "**Boughs hang on ropes now.** Walk under one and two small faeries show up to cut it down.",
+          "weight": "big",
+          "kind": "new",
+          "media": "boughs"
+        },
+        {
+          "text": "**New talks in the fairy hall,** with Valcazmis and the Standard-Bearer.",
+          "weight": "medium",
+          "kind": "new"
+        },
+        {
+          "text": "**John Rotter looks like a trader now.** He has a lantern and a camp, and his rifle stays on his back until you make him angry. His prices show the trophies he wants.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "rotter"
+        },
+        {
+          "text": "**Perks and Essences have shorter, clearer descriptions.**",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**Salamander** only makes you immune to fire now. Casting fire while you burn is its own perk, Firebrand.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "**Lake Daughter is now Gills,** and only lets you breathe water. Casting lightning while you're wet is its own perk, Live Wire.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "The controls list says \"Jump\" until you learn to fly.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Sparkles no longer hide Kasey at the start.",
+          "weight": "small",
+          "kind": "fixed"
+        }
+      ],
+      "media": [
+        {
+          "name": "wand",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.5/wand.mp4",
+          "sha256": "ac68909b72fe929f3966eb5a3b66c5b8a80bbb22440a79a2ac8015f6274b63bc",
+          "size": 1771187,
+          "width": 1280,
+          "height": 720,
+          "seconds": 7.0,
+          "sound": false,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.5/wand.webp",
+            "sha256": "5cff2730eef363a0ec63b54541e7e23a25395d0baad41a34bd559041b5113e05",
+            "size": 63338
+          }
+        },
+        {
+          "name": "boughs",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.5/boughs.mp4",
+          "sha256": "774f830df2f14f7648b40f42de92345b67963d020808fa8e767048ed4b4f5a5d",
+          "size": 1665253,
+          "width": 1280,
+          "height": 720,
+          "seconds": 7.0,
+          "sound": false,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.5/boughs.webp",
+            "sha256": "225e58123e061f7ab053eb2c37ac53f4af6ab072439aa1c0cbc24a631a77c252",
+            "size": 65842
+          }
+        },
+        {
+          "name": "rotter",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.5/rotter.mp4",
+          "sha256": "ac8bd6d31c176bf3cdeee0c52c8248843d453e7062786fd75373b343dc9c56d2",
+          "size": 2271834,
+          "width": 1280,
+          "height": 720,
+          "seconds": 7.33,
+          "sound": false,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.5/rotter.webp",
+            "sha256": "2fa22bc197543ed993d3a9ceb8384822503740f9adb7e08245624a3eb351e33e",
+            "size": 70706
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.5/flower-of-rot-0.8.5-win64.zip",
+      "sha256": "ce886a36e213b80e12db6e833f5eed799bcb8e4c3966be0e0d534cd4472f9109",
+      "size": 74174810
+    },
+    {
       "version": "0.8.4",
       "date": "2026-12-29",
       "channel": "stable",
