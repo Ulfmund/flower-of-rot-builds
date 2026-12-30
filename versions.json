@@ -2,6 +2,15 @@
   "format": 1,
   "game": [
     {
+      "version": "0.8.4",
+      "date": "2026-12-29",
+      "channel": "stable",
+      "notes": "## Fixed\n- **The thorns in the Tamer's fight hit once.** They used to hit many times in a row, and killed Kasey almost at once.\n- **Trees no longer fall down when you land on them softly.** Losing a few leaves could bring down a whole tree.",
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.4/flower-of-rot-0.8.4-win64.zip",
+      "sha256": "ef681e8d1ee06f64b87b7c236a8d00c9a70829949ce83bce870ec915458d7e4a",
+      "size": 74063551
+    },
+    {
       "version": "0.8.3",
       "date": "2026-12-29",
       "channel": "stable",
