@@ -2,6 +2,186 @@
   "format": 1,
   "game": [
     {
+      "version": "0.8.3",
+      "date": "2026-12-29",
+      "channel": "stable",
+      "notes": "## New\n- **The Old Workings are built anew.** Big open caverns, with tight old tunnels between them.\n- **Anyone can parry.** Press the shield button right before something hits you, and you knock it away. You don't need a shield anymore.\n- **A gate to the human world** stands in the first fairy hall, where the bed was. Its doorkeeper asks if you're ready first.\n\n## Changed\n- **Monsters' blood turns to gold.** Faerie gold replaces the red crystals.\n- **Toxic gas is a real gas now.** It pools, leaks out when you dig, and gets pushed around by wind and blasts. Without a canary, wait in the clear spots and cross between gusts.\n- **Hector's Cabin** is a bit bigger, and it has stairs.\n- Dirt falls before a bough does.\n- With a shield, a well-timed block parries. Any other block wears the shield down.\n- The note in the cellar says more.\n- If your garden is locked, Kasey tells you why.\n- Your gold is always shown, even when you have none.\n\n## Fixed\n- The giant trees at the edges of the clearing are taller. A good hover could sneak past them.\n- Trips from 0.8.2 are over, because the world has changed. In Story you keep what you had won.",
+      "lines": [
+        {
+          "text": "**The Old Workings are built anew.** Big open caverns, with tight old tunnels between them.",
+          "weight": "big",
+          "kind": "new",
+          "media": "workings"
+        },
+        {
+          "text": "**Anyone can parry.** Press the shield button right before something hits you, and you knock it away. You don't need a shield anymore.",
+          "weight": "big",
+          "kind": "new",
+          "media": "parry"
+        },
+        {
+          "text": "**A gate to the human world** stands in the first fairy hall, where the bed was. Its doorkeeper asks if you're ready first.",
+          "weight": "big",
+          "kind": "new",
+          "media": "gate"
+        },
+        {
+          "text": "**Monsters' blood turns to gold.** Faerie gold replaces the red crystals.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "gold"
+        },
+        {
+          "text": "**Toxic gas is a real gas now.** It pools, leaks out when you dig, and gets pushed around by wind and blasts. Without a canary, wait in the clear spots and cross between gusts.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "gas"
+        },
+        {
+          "text": "**Hector's Cabin** is a bit bigger, and it has stairs.",
+          "weight": "big",
+          "kind": "changed",
+          "media": "cabin"
+        },
+        {
+          "text": "Dirt falls before a bough does.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "With a shield, a well-timed block parries. Any other block wears the shield down.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "The note in the cellar says more.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "If your garden is locked, Kasey tells you why.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "Your gold is always shown, even when you have none.",
+          "weight": "medium",
+          "kind": "changed"
+        },
+        {
+          "text": "The giant trees at the edges of the clearing are taller. A good hover could sneak past them.",
+          "weight": "small",
+          "kind": "fixed"
+        },
+        {
+          "text": "Trips from 0.8.2 are over, because the world has changed. In Story you keep what you had won.",
+          "weight": "small",
+          "kind": "fixed"
+        }
+      ],
+      "media": [
+        {
+          "name": "workings",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.3/workings.mp4",
+          "sha256": "6fbbedcdcd3aa81f31ec76fdca84cf60324d30e1dcbb960054086e7105af7ccb",
+          "size": 3414218,
+          "width": 1280,
+          "height": 720,
+          "seconds": 11.5,
+          "sound": false,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.3/workings.webp",
+            "sha256": "9ab82d4fb3cff5d9a1d059c4b74f67d5c5f895522ce694d844f6c6cb0102013e",
+            "size": 27236
+          }
+        },
+        {
+          "name": "parry",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.3/parry.mp4",
+          "sha256": "42b0a13c1a3552d0c6c6793126f70f392fe829feef2c7c1eaa556ab30b6ffdcb",
+          "size": 3330163,
+          "width": 1280,
+          "height": 720,
+          "seconds": 8.0,
+          "sound": false,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.3/parry.webp",
+            "sha256": "57807859dd9f819f0a77aabd25476227f6e51bec846208776c3167149b1419d0",
+            "size": 35534
+          }
+        },
+        {
+          "name": "gate",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.3/gate.mp4",
+          "sha256": "99ee1101ea609f76d3eaeef19e14c3980cc158c25842e6f6a8868adbdc4f3d65",
+          "size": 2216146,
+          "width": 1280,
+          "height": 720,
+          "seconds": 8.3,
+          "sound": false,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.3/gate.webp",
+            "sha256": "4a5cf5f70467a06c270f0e48f47af2b337beb07533558086073b929b448cf285",
+            "size": 73246
+          }
+        },
+        {
+          "name": "gold",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.3/gold.mp4",
+          "sha256": "8f87323b36335bf45ded295693765e60b8ce79c9f8d2420af5dee3e0f9d5dd7f",
+          "size": 2172931,
+          "width": 1280,
+          "height": 720,
+          "seconds": 7.67,
+          "sound": false,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.3/gold.webp",
+            "sha256": "8cf00e6b4ae4ca0e8854b4a37f1d2b866ab488b890d1fcabd63e46ad024c146d",
+            "size": 32362
+          }
+        },
+        {
+          "name": "gas",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.3/gas.mp4",
+          "sha256": "e55162fc4f02d3003f4d885565fdf6f50e743a1acd800fbb4536eb7547e1db8e",
+          "size": 2293247,
+          "width": 1280,
+          "height": 720,
+          "seconds": 10.5,
+          "sound": false,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.3/gas.webp",
+            "sha256": "8acc750c754a0c3894994f8ade8e16d9fd0722178f1f5cf829eba48ef5e0fa08",
+            "size": 23008
+          }
+        },
+        {
+          "name": "cabin",
+          "kind": "clip",
+          "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.3/cabin.mp4",
+          "sha256": "d5f860e5d8e63108f49d9304cd8d299cda0d1839a896a12504ed73e2f96b5eb8",
+          "size": 4388082,
+          "width": 1280,
+          "height": 720,
+          "seconds": 11.8,
+          "sound": false,
+          "poster": {
+            "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.3/cabin.webp",
+            "sha256": "4816cec9b9ea9b7e71c7b23bbf56e67ad1b9144f27d40fb9d2893131a3068f66",
+            "size": 57012
+          }
+        }
+      ],
+      "url": "https://github.com/Ulfmund/flower-of-rot-builds/releases/download/v0.8.3/flower-of-rot-0.8.3-win64.zip",
+      "sha256": "3920bca5ff89c0f320ed39834a6199ec96f09ad4a333ef13504f3dc60fba8985",
+      "size": 74049638
+    },
+    {
       "version": "0.8.2",
       "date": "2026-12-29",
       "channel": "stable",
